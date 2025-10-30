@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Balqeyis\\Desktop\\Extension\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0777BDD0-47F4-4AF2-8AFE-77A7A9F43AE2}|Extension\\Extension.csproj|c:\\users\\balqeyis\\desktop\\extension\\extension\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0777BDD0-47F4-4AF2-8AFE-77A7A9F43AE2}|Extension\\Extension.csproj|solutionrelative:extension\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0777BDD0-47F4-4AF2-8AFE-77A7A9F43AE2}|Extension\\Extension.csproj|c:\\users\\balqeyis\\desktop\\extension\\extension\\models\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0777BDD0-47F4-4AF2-8AFE-77A7A9F43AE2}|Extension\\Extension.csproj|solutionrelative:extension\\models\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\Extension\\Extension\\Models\\Helper.cs",
+              "RelativeDocumentMoniker": "Extension\\Models\\Helper.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\Extension\\Extension\\Models\\Helper.cs*",
+              "RelativeToolTip": "Extension\\Models\\Helper.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T17:43:02.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Balqeyis\\Desktop\\Extension\\Extension\\Program.cs",
+              "RelativeDocumentMoniker": "Extension\\Program.cs",
+              "ToolTip": "C:\\Users\\Balqeyis\\Desktop\\Extension\\Extension\\Program.cs*",
+              "RelativeToolTip": "Extension\\Program.cs*",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T17:41:10.592Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
